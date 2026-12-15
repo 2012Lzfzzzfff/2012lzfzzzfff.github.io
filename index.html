@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zhifei Lyu</title>
-<meta name="description" content="Zhifei Lyu, PhD candidate at the University of Southampton: thermoelectric cooling of chip hotspots and AI-assisted thermal design.">
+<title>Zhifei (Jeff) Lyu | Electronics Cooling and Physics-Informed Machine Learning</title>
+<meta name="description" content="Zhifei (Jeff) Lyu, Marie Skłodowska-Curie Doctoral Researcher at the University of Southampton: thermal management of advanced electronics, micro-thermoelectric cooling, multi-chiplet packages and physics-informed machine learning.">
+<meta property="og:title" content="Zhifei (Jeff) Lyu">
+<meta property="og:description" content="Advanced electronics cooling, semiconductor packaging and physics-informed machine learning. University of Southampton.">
+<meta property="og:image" content="https://2012lzfzzzfff.github.io/files/research/multichiplet_overview.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,9 +17,9 @@
     <a class="brand" href="#top">Zhifei Lyu</a>
     <div class="links">
       <a href="#about">About</a>
-      <a href="#background">Background</a>
-      <a href="#news">News</a>
-      <a href="#publications">Publications</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <!-- Restore when the first paper or preprint is out: <a href="#publications">Publications</a> -->
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
     </div>
@@ -29,16 +32,19 @@
   <section class="profile">
     <img class="avatar" src="files/avatar.jpg" alt="Zhifei Lyu" width="168" height="168">
     <div>
-      <h1>Zhifei(Jeff) Lyu</h1>
-      <p class="role">PhD Candidate, University of Southampton<br>
-         Marie Skłodowska-Curie Doctoral Candidate (DC15), MGICIAN network</p>
+      <h1>Zhifei (Jeff) Lyu</h1>
+      <p class="role">Marie Skłodowska-Curie Doctoral Researcher<br>
+         School of Electronics and Computer Science<br>
+         University of Southampton, UK</p>
+      <p class="tagline">Advanced Electronics Cooling <span>·</span> Semiconductor Packaging <span>·</span> Physics-Informed Machine Learning</p>
       <p class="contact">
         <a href="mailto:zhifei.lyu@soton.ac.uk">zhifei.lyu@soton.ac.uk</a>
-        <span class="sep">·</span><a href="https://orcid.org/0009-0000-0364-0474">ORCID</a>
-        <span class="sep">·</span><a href="https://www.linkedin.com/in/zhifei-lyu-bbb53b19b/">LinkedIn</a>
-        <span class="sep">·</span><a href="https://github.com/2012Lzfzzzfff">GitHub</a>
+        <a href="https://orcid.org/0009-0000-0364-0474">ORCID</a>
+        <a href="https://www.linkedin.com/in/zhifei-lyu-bbb53b19b/">LinkedIn</a>
+        <a href="https://github.com/2012Lzfzzzfff">GitHub</a>
         <!-- Add when available:
-        <span class="sep">·</span><a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a>
+        <a href="files/cv_zhifei_lyu.pdf">CV</a>
+        <a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a>
         -->
       </p>
     </div>
@@ -47,89 +53,141 @@
   <!-- ===== About ===== -->
   <section id="about">
     <h2>About Me</h2>
-    <p>I am a PhD candidate at the University of Southampton, supervised by
-      Dr Ruomeng Huang. My project, <em>Smart Design of Thermoelectric
-      Coolers for On-Chip Cooling Applications</em>, is part of the Marie Skłodowska-Curie
-      doctoral network MGICIAN (Magnesium Alloys for Efficient Solid-State Cooling).</p>
-    <p>My research sits between thermal engineering and artificial intelligence. Thermoelectric
-      coolers can remove heat from hotspots on chips, but designing one means searching a large space
-      of materials, leg geometries, electrical contacts and package interfaces, and every detailed
-      multiphysics simulation is expensive. I build machine-learning surrogate models that learn from
-      physics-based simulations: neural networks and Gaussian processes combined with physical models
-      of the cooler, so that many designs can be evaluated far faster than with full simulation while
-      the predictions stay within what the physics allows.</p>
-    <p>I am particularly interested in when such models can be trusted: how much training data they
-      need, how far they can extrapolate beyond the designs they were trained on, how uncertain their
-      predictions are, and how physical knowledge makes them more data-efficient. In the longer term I
-      want to use AI to design and control whole chip cooling systems, with thermoelectric coolers
-      working alongside liquid cooling to reduce the energy the system uses.</p>
-    <p>Before the PhD I spent two and a half years on thermal and fluid simulation of power
-      electronics at Huawei in Germany, where I built Python and MATLAB workflows for parametric
-      thermal studies, alongside an M.Sc. in Automotive Engineering at the Technical University
-      of Munich.</p>
-
-    <h3>Research Interests</h3>
-    <p class="tag-group">AI and machine learning</p>
-    <ul class="tags">
-      <li>Physics-informed machine learning</li>
-      <li>Surrogate models for multiphysics simulation</li>
-      <li>Neural networks and Gaussian processes</li>
-      <li>Uncertainty quantification and extrapolation</li>
-      <li>Data-efficient learning</li>
-      <li>AI-assisted design optimisation</li>
-      <li>AI for thermal management and control</li>
-    </ul>
-    <p class="tag-group">Thermal engineering</p>
-    <ul class="tags tags-alt">
-      <li>On-chip thermoelectric cooling</li>
-      <li>Electrical contacts and thermal interfaces</li>
-      <li>Hybrid thermoelectric and liquid cooling</li>
-      <li>System-level energy of chip cooling</li>
-      <li>Multiphysics simulation (COMSOL, OpenFOAM)</li>
-    </ul>
+    <p>I am a Marie Skłodowska-Curie Doctoral Researcher at the University of Southampton, supervised by
+      Dr Ruomeng Huang, in the European doctoral network MGICIAN (project DC15). My research addresses the
+      thermal limits of advanced semiconductor packages, where chiplets and heterogeneous integration place
+      more power in less area.</p>
+    <p>My current work combines micro-thermoelectric cooling, multiphysics modelling and physics-informed
+      machine learning. I write my own finite-volume models of thermoelectric devices and multi-chiplet
+      packages, use COMSOL simulations as high-fidelity references, and train learning models on the gap
+      between the two. The goal is temperature prediction that is fast and data-efficient enough to choose
+      the currents of local coolers under a limited electrical power budget. I am also interested in
+      embedded microfluidic and two-phase cooling, and in designing devices, packages and cooling systems
+      together.</p>
+    <p>Before the PhD, I spent two and a half years at Huawei in Germany, alongside my M.Sc. in Automotive
+      Engineering at the Technical University of Munich, working on thermal and fluid simulation of SiC
+      power modules. My master's thesis extended an OpenFOAM multiphase solver at C++ source level.</p>
   </section>
 
-  <!-- ===== Background ===== -->
-  <section id="background">
-    <h2>Background</h2>
-    <p class="muted">Universities, research networks and companies I have been part of.</p>
-    <div class="orgs">
-      <!-- One card per organisation; logos live in files/logos/ -->
-      <div class="org">
-        <div class="logo"><img src="files/logos/soton.png" alt="University of Southampton"></div>
-        <p class="org-name">University of Southampton</p>
-        <p class="org-role">PhD candidate</p>
+  <!-- ===== Research ===== -->
+  <section id="research">
+    <h2>Research Interests</h2>
+    <p class="vision">Understanding and overcoming the thermal limits of advanced electronic systems through
+      physics-based modelling, emerging cooling technologies and machine learning.</p>
+    <p class="chain">Energy-efficient computing <span>→</span> thermal limits of advanced electronics
+      <span>→</span> chiplets and heterogeneous integration <span>→</span> advanced cooling
+      <span>→</span> physics-informed modelling and optimisation</p>
+    <div class="cols">
+      <div class="col">
+        <p class="col-no">01</p>
+        <h3>Advanced Electronics Cooling</h3>
+        <ul>
+          <li>On-chip and near-junction cooling</li>
+          <li>Micro-thermoelectric cooling</li>
+          <li>Hybrid thermoelectric and liquid cooling</li>
+          <li>High-heat-flux thermal management</li>
+          <li class="next">Embedded microfluidic and two-phase cooling</li>
+        </ul>
       </div>
-      <div class="org">
-        <div class="logo"><img src="files/logos/mgician.svg" alt="MGICIAN"></div>
-        <p class="org-name">MGICIAN</p>
-        <p class="org-role">MSCA Doctoral Network, DC15</p>
+      <div class="col">
+        <p class="col-no">02</p>
+        <h3>Semiconductor Packaging and Electrothermal Design</h3>
+        <ul>
+          <li>Chiplets and heterogeneous integration</li>
+          <li>Multiscale heat transport, from micrometre legs to the package</li>
+          <li>Electrothermal coupling</li>
+          <li>Thermal interfaces and contact resistance</li>
+          <li>Device and package thermal co-design</li>
+          <li class="next">3D stacked integration</li>
+        </ul>
       </div>
-      <div class="org">
-        <div class="logo"><img src="files/logos/polyu.png" alt="The Hong Kong Polytechnic University"></div>
-        <p class="org-name">The Hong Kong Polytechnic University</p>
-        <p class="org-role">Research assistant</p>
+      <div class="col">
+        <p class="col-no">03</p>
+        <h3>Physics-Informed Machine Learning</h3>
+        <ul>
+          <li>Multi-fidelity modelling and residual learning</li>
+          <li>Data-efficient surrogate modelling</li>
+          <li>Physics-guided design optimisation</li>
+          <li>Uncertainty quantification</li>
+          <li>Power allocation for active cooling</li>
+          <li class="next">Real-time thermal control</li>
+        </ul>
       </div>
-      <div class="org">
-        <div class="logo"><img src="files/logos/tum.png" alt="Technical University of Munich"></div>
-        <p class="org-name">Technical University of Munich</p>
-        <p class="org-role">M.Sc. Automotive Engineering</p>
+    </div>
+    <p class="legend"><span class="dot"></span>Current or past work &nbsp; <span class="dot next"></span>Interests I want to develop next</p>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects">
+    <h2>Selected Research Projects</h2>
+
+    <article class="project feature">
+      <figure>
+        <a class="zoom" href="files/research/multichiplet_overview.webp">
+          <picture>
+            <source srcset="files/research/multichiplet_overview.webp" type="image/webp">
+            <img src="files/research/multichiplet_overview.png" width="1830" height="984" loading="lazy"
+                 alt="Exploded 3D model of a multi-chiplet package with a cold plate, lid, micro-thermoelectric modules, twelve chiplets and an I/O die, next to a chiplet power map and the simulated junction temperature">
+          </picture>
+        </a>
+        <figcaption>COMSOL model of the package (exploded view), with the chiplet power map and the
+          simulated junction temperature of one design. Click to enlarge.</figcaption>
+      </figure>
+      <div class="project-text">
+        <h3>Physics-Informed Modelling of Multi-Chiplet Cooling</h3>
+        <p class="meta">Ongoing research · University of Southampton</p>
+        <p>I study a server-class processor package with twelve compute chiplets and an I/O die, in which
+          each chiplet carries its own micro-thermoelectric module between the die and the lid. A
+          three-dimensional finite-volume model that I wrote gives a fast physics-based estimate; full
+          electrothermal simulations in COMSOL give the reference. A neural network learns the remaining
+          difference from a limited number of simulations. The combined model is used to set the cooler
+          current of each chiplet under a total electrical power budget.</p>
+        <p class="kw">COMSOL Multiphysics · own 3D finite-volume solver (GPU) · PyTorch · electrothermal coupling</p>
+        <p class="note">Work in progress; quantitative results will follow with the publication.</p>
       </div>
-      <div class="org">
-        <div class="logo"><img src="files/logos/ude.png" alt="University of Duisburg-Essen"></div>
-        <p class="org-name">University of Duisburg&#8209;Essen</p>
-        <p class="org-role">B.Sc. Mechanical Engineering</p>
+    </article>
+
+    <article class="project">
+      <figure>
+        <a class="zoom" href="files/research/microtec_device.webp">
+          <picture>
+            <source srcset="files/research/microtec_device.webp" type="image/webp">
+            <img src="files/research/microtec_device.png" width="1956" height="718" loading="lazy"
+                 alt="Schematic of thermoelectric legs under a chip hotspot, and the COMSOL geometry of a micro-thermoelectric module with resolved legs on one chiplet">
+          </picture>
+        </a>
+        <figcaption>Left: thermoelectric pair under a hotspot (schematic). Right: COMSOL geometry of a
+          module with every leg resolved, between modules represented by equivalent blocks. Click to enlarge.</figcaption>
+      </figure>
+      <div class="project-text">
+        <h3>Micro-Thermoelectric Cooling for Localised Hotspots</h3>
+        <p class="meta">Ongoing research · MSCA doctoral network MGICIAN</p>
+        <p>Magnesium-based thermoelectric materials, the focus of MGICIAN, can pump heat away from a
+          hotspot, but at leg lengths of a few tens of micrometres the electrical and thermal contact
+          resistances decide whether a cooler helps at all. I developed a one-dimensional model of a
+          thermoelectric pair with temperature-dependent properties, Thomson heat and contacts at both
+          ends, compared it with measurements of a published micro-thermoelectric device, and use it
+          together with COMSOL to find which leg lengths and contact qualities give net cooling.</p>
+        <p class="kw">Peltier cooling · contact resistance · device-level electrothermal modelling · Python, COMSOL</p>
       </div>
-      <div class="org">
-        <div class="logo"><img src="files/logos/huawei.png" alt="Huawei"></div>
-        <p class="org-name">Huawei Technologies</p>
-        <p class="org-role">Thermal and fluid simulation</p>
-      </div>
-      <div class="org">
-        <div class="logo"><img src="files/logos/liangdao.svg" alt="LiangDao"></div>
-        <p class="org-name">LiangDao</p>
-        <p class="org-role">Multiphysics simulation</p>
-      </div>
+    </article>
+
+    <div class="project-pair">
+      <article class="project text-only">
+        <h3>Thermal Management of SiC Power Electronics</h3>
+        <p class="meta">Huawei Technologies, Weilheim, Germany · 2023–2025</p>
+        <p>Conjugate heat transfer simulations of SiC power modules in COMSOL and ANSYS Fluent, from the
+          chip through interface materials and substrate to the cooler. I studied jet impingement and
+          two-phase cooling concepts and transient thermal limits, compared simulations with measured
+          temperatures, and automated parametric design studies in Python and MATLAB.</p>
+      </article>
+      <article class="project text-only">
+        <h3>Multiphase Flow Solver Development in OpenFOAM</h3>
+        <p class="meta">Master's thesis · Technical University of Munich · 2026</p>
+        <p>Extension of an OpenFOAM volume-of-fluid solver at C++ source level for multiphase flow with
+          deforming interfaces: geometric interface reconstruction (plicRDF, VOSET), curvature-dependent
+          surface tension and fluid-solid coupling.</p>
+      </article>
     </div>
   </section>
 
@@ -138,50 +196,54 @@
     <h2>News</h2>
     <ul class="news">
       <!-- Newest first. Copy a line to add an item. -->
-      <li><span class="date">Sep 2026</span>Started my PhD at the University of Southampton as an MSCA Doctoral Candidate in the MGICIAN network.</li>
+      <li><span class="date">Dec 2026</span>Joined Working Group 2 (Measurements and Metrics) of the COST Action CA24120 SUSTENET.</li>
+      <li><span class="date">Sep 2026</span>Started my PhD at the University of Southampton as an MSCA Doctoral Researcher in the MGICIAN network.</li>
       <li><span class="date">Jul 2026</span>Joined The Hong Kong Polytechnic University as a research assistant for three months.</li>
       <li><span class="date">May 2026</span>Completed my M.Sc. in Automotive Engineering at the Technical University of Munich.</li>
     </ul>
   </section>
 
-  <!-- ===== Publications ===== -->
+  <!-- ===== Publications (hidden until the first paper or preprint; also restore the nav link) =====
   <section id="publications">
     <h2>Publications</h2>
-    <p class="muted">Publications will be listed here as they appear.</p>
-    <!-- Template for one entry:
     <div class="pub">
       <p class="pub-title">Title of the paper</p>
       <p class="pub-authors"><strong>Zhifei Lyu</strong>, Co-author, Ruomeng Huang</p>
       <p class="pub-venue"><em>Journal or Conference</em>, 2027.
         <a href="https://doi.org/XXXX">DOI</a> · <a href="files/paper.pdf">PDF</a></p>
     </div>
-    -->
   </section>
+  -->
 
   <!-- ===== Experience ===== -->
   <section id="experience">
     <h2>Experience</h2>
     <div class="item">
+      <div class="when">Sep 2026 – now</div>
+      <div>
+        <p class="what">Doctoral Researcher (MSCA DC15), University of Southampton, UK</p>
+        <p class="muted">See the research projects above.</p>
+      </div>
+    </div>
+    <div class="item">
       <div class="when">Jul – Sep 2026</div>
       <div>
         <p class="what">Research Assistant, The Hong Kong Polytechnic University, Hong Kong</p>
-        <p class="muted">CFD modelling and simulation of smoke stratification from smouldering fires.</p>
+        <p class="muted">CFD modelling of smoke stratification from smouldering fires.</p>
       </div>
     </div>
     <div class="item">
       <div class="when">Mar 2023 – Sep 2025</div>
       <div>
         <p class="what">Thermal/Fluid Modelling and Simulation, Huawei Technologies, Weilheim, Germany</p>
-        <p class="muted">Conjugate heat transfer of SiC power modules in COMSOL and ANSYS Fluent: chip, interface
-          materials, substrate and cooler; jet impingement and two-phase cooling concepts; validation against
-          measured temperatures.</p>
+        <p class="muted">SiC power-module thermal management (see projects), alongside the M.Sc.</p>
       </div>
     </div>
     <div class="item">
       <div class="when">Mar – Dec 2022</div>
       <div>
         <p class="what">Multiphysics Simulation, LiangDao GmbH, Munich, Germany</p>
-        <p class="muted">Electromagnetic interference and noise simulation, environmental modelling and scatterer analysis.</p>
+        <p class="muted">Electromagnetic interference, thermal and environmental simulation of automotive electronics.</p>
       </div>
     </div>
   </section>
@@ -192,15 +254,18 @@
     <div class="item">
       <div class="when">2026 – now</div>
       <div>
-        <p class="what">PhD, University of Southampton, UK</p>
-        <p class="muted">MSCA Doctoral Candidate (DC15), MGICIAN network.</p>
+        <p class="what">PhD, Electronics and Computer Science, University of Southampton, UK</p>
+        <p class="muted">Smart Design of Thermoelectric Coolers for On-Chip Cooling Applications.
+          MSCA Doctoral Network MGICIAN (Magnesium Alloys for Efficient Solid-State Cooling), DC15.</p>
       </div>
     </div>
     <div class="item">
       <div class="when">2026</div>
       <div>
         <p class="what">M.Sc. Automotive Engineering, Technical University of Munich, Germany</p>
-        <p class="muted">Thesis: extension of an OpenFOAM volume-of-fluid solver at C++ source level.</p>
+        <p class="muted">Master's thesis on OpenFOAM solver development (see projects). Semester thesis:
+          multiphysics modelling of polymer processing in micro-scale packaging gaps (about 80 µm),
+          coupling heat transfer, viscous flow and curing kinetics, validated against experiments.</p>
       </div>
     </div>
     <div class="item">
@@ -210,13 +275,24 @@
       </div>
     </div>
 
-    <h3>Skills</h3>
+    <div class="logos" aria-label="Institutions">
+      <img src="files/logos/soton.png" alt="University of Southampton" title="University of Southampton">
+      <img src="files/logos/mgician.svg" alt="MGICIAN" title="MGICIAN, MSCA Doctoral Network">
+      <img src="files/logos/polyu.png" alt="The Hong Kong Polytechnic University" title="The Hong Kong Polytechnic University">
+      <img src="files/logos/tum.png" alt="Technical University of Munich" title="Technical University of Munich">
+      <img src="files/logos/ude.png" alt="University of Duisburg-Essen" title="University of Duisburg-Essen">
+      <img src="files/logos/huawei.png" alt="Huawei" title="Huawei Technologies">
+      <img src="files/logos/liangdao.svg" alt="LiangDao" title="LiangDao">
+    </div>
+
+    <h3>Technical Skills</h3>
     <ul class="skills">
-      <li><span>Machine learning</span>PyTorch, scikit-learn, Gaussian process regression, neural-network surrogate models</li>
-      <li><span>Scientific computing</span>Python (NumPy, SciPy, pandas, Matplotlib), MATLAB, C/C++</li>
       <li><span>Simulation</span>COMSOL Multiphysics, ANSYS Fluent, OpenFOAM (C++ solver development)</li>
+      <li><span>Numerical methods</span>Finite-volume and Newton solvers written from scratch, GPU computing</li>
+      <li><span>Machine learning</span>PyTorch, scikit-learn, Gaussian process regression, surrogate models</li>
+      <li><span>Programming</span>Python (NumPy, SciPy, pandas, Matplotlib), MATLAB, C/C++</li>
       <li><span>Computing</span>Linux, HPC clusters, Git</li>
-      <li><span>Languages</span>Chinese (native), English, German</li>
+      <li><span>Languages</span>Chinese (native), English (C1), German (B2)</li>
     </ul>
   </section>
 
@@ -225,8 +301,28 @@
 <footer class="wrap footer">
   <p class="funding">This project has received funding from the European Union's Horizon Europe research
     and innovation programme under the Marie Skłodowska-Curie grant agreement No 101227508.</p>
-  <p>© 2026 Zhifei Lyu · Last updated November 2026</p>
+  <p>© 2026 Zhifei Lyu · Last updated December 2026</p>
 </footer>
+
+<dialog id="lightbox" aria-label="Enlarged figure">
+  <img alt="">
+</dialog>
+<script>
+  // Click a research figure to enlarge it; click anywhere or press Esc to close.
+  (function () {
+    var box = document.getElementById("lightbox"), img = box.querySelector("img");
+    if (!box.showModal) return;                      // old browsers just follow the link
+    document.querySelectorAll("a.zoom").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        img.src = a.getAttribute("href");
+        img.alt = a.querySelector("img").alt;
+        box.showModal();
+      });
+    });
+    box.addEventListener("click", function () { box.close(); });
+  })();
+</script>
 
 </body>
 </html>
